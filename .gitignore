@@ -1,0 +1,16 @@
+.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+notes/
+
+
+.idea/
+.DS_Store
